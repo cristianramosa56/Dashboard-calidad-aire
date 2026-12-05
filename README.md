@@ -11,13 +11,13 @@ El objetivo de esta aplicación es mostrar el análisis estadístico en una herr
 ## Enlaces del Proyecto
 
 * **Aplicación Web en Vivo (Streamlit Community Cloud):** 🔗 [Acceder al Dashboard Interactivo](PENDIENTE_URL_STREAMLIT)
-* **Fuente Original de Datos (Datos Abiertos Colombia):** 🔗 [Calidad del Aire en Colombia - IDEAM](https://datos.gov.co)
+* **Fuente Original de Datos (Datos Abiertos Colombia):** 🔗 [Calidad del Aire en Colombia - IDEAM](https://www.datos.gov.co/resource/kekd-7v7h.csv)
 
 ## Vista Previa de la Aplicación
 
-![Captura del Dashboard Interactivo](captura_dasboard1.png)
-![Captura del Dashboard Interactivo](captura_dasboard2.png)
-![Captura del Dashboard Interactivo](captura_dasboard3.png)
+![Primera captura del Dashboard Interactivo](Captura_dasboard1.png)
+![Segunda captura del Dashboard Interactivo](Captura_dasboard2.png)
+![Tercera captura del Dashboard Interactivo](Captura_dasboard3.png)
 
 ## Funcionalidades y Arquitectura del Dashboard
 
