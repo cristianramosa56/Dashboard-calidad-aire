@@ -10,7 +10,7 @@ El objetivo de esta aplicación es mostrar el análisis estadístico en una herr
 
 ## Enlaces del Proyecto
 
-* **Aplicación Web en Vivo (Streamlit Community Cloud):** 🔗 [Acceder al Dashboard Interactivo](PENDIENTE_URL_STREAMLIT)
+* **Aplicación Web en Vivo (Streamlit Community Cloud):** 🔗 [Acceder al Dashboard Interactivo](https://dashboard-calidad-aire-igddma3gjwzrvxbtqrrndy.streamlit.app/)
 * **Fuente Original de Datos (Datos Abiertos Colombia):** 🔗 [Calidad del Aire en Colombia - IDEAM](https://www.datos.gov.co/resource/kekd-7v7h.csv)
 
 ## Vista Previa de la Aplicación
