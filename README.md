@@ -15,9 +15,9 @@ El objetivo de esta aplicación es mostrar el análisis estadístico en una herr
 
 ## Vista Previa de la Aplicación
 
-![Captura del Dashboard Interactivo](captura_dashboard1.png)
-![Captura del Dashboard Interactivo](captura_dashboard2.png)
-![Captura del Dashboard Interactivo](captura_dashboard3.png)
+![Captura del Dashboard Interactivo](captura_dasboard1.png)
+![Captura del Dashboard Interactivo](captura_dasboard2.png)
+![Captura del Dashboard Interactivo](captura_dasboard3.png)
 
 ## Funcionalidades y Arquitectura del Dashboard
 
